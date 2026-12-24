@@ -2,14 +2,14 @@
 
 Automated daily digest of OpenAI and Azure deprecations, new tool launches, and announcements.
 
-![Deprecations](https://img.shields.io/badge/deprecations-0-red) ![New Tools](https://img.shields.io/badge/new_tools-1-green) ![Last Run](https://img.shields.io/badge/last_run-2026-12-23-blue)
+![Deprecations](https://img.shields.io/badge/deprecations-0-red) ![New Tools](https://img.shields.io/badge/new_tools-1-green) ![Last Run](https://img.shields.io/badge/last_run-2026-12-24-blue)
 
 ## What this tracks
 - **OpenAI** — blog posts, model deprecations, API changes, changelog
 - **Azure** — AI/ML service updates, retirements, new service launches
 - **GitHub** — Copilot and Actions changelog
 
-## Latest digest (2026-12-23)
+## Latest digest (2026-12-24)
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@ Automated daily digest of OpenAI and Azure deprecations, new tool launches, and 
 
 ### 🚀 New Launches
 
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — *OpenAI*
+- [Animating worlds](https://openai.com/index/animating-worlds) — *OpenAI*
 
 ## Digest archive
 All digests are stored in [`/digests`](./digests/) as dated Markdown files.
